@@ -27,7 +27,8 @@ To create and configure IAM users and groups in AWS, assign permissions using IA
 
 **Screenshot 1 – AWS IAM Dashboard**
 
-<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/a8ad1f64-739b-486b-bf53-ef2a8440b543" />
+<img width="1916" height="1027" alt="Screenshot 2026-12-08 072315" src="https://github.com/user-attachments/assets/d71abb81-3f22-4280-9f99-88327b2889b9" />
+
 
 
 
@@ -50,7 +51,7 @@ The IAM group `cloudSecurity_2026` is created.
 
 **Screenshot 2 – IAM Group Creation**
 
-<img width="1917" height="1020" alt="Screenshot 2026-12-08 055941" src="https://github.com/user-attachments/assets/14edef3d-ec0a-4b58-9797-c6013223fd47" />
+<img width="1916" height="1027" alt="image" src="https://github.com/user-attachments/assets/9cb521e0-f068-4d61-9432-b3d6fd3e3aca" />
 
 
 ### Step 3: Attach an IAM Policy to the Group
